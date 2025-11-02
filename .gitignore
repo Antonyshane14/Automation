@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv
+
+# Screenshots
+*.png
+error_*.png
+login_error.png
+checkbox_error.png
+courses_list_error.png
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Personal files
+Bank Login Security Questions/
+Case study/
+Company Docs/
+Logo/
+Sales Associate Reusme/
